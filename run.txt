@@ -310,4 +310,8 @@ E:\coba1\ticketing_app2-main-main>npm run dev
 
   LARAVEL v12.47.0  plugin v2.0.1
 
+
   ➜  APP_URL: http://localhost
+
+ctrl + /
+mysql
