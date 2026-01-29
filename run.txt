@@ -1861,3 +1861,6 @@ Tinggal bilang mau fokus ke bagian mana 😄
 
 No file chosenNo file chosen
 ChatGPT can make mistakes. Check important info. See Cookie Preferences.
+
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+npm run dev
